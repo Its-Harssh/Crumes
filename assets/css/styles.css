@@ -29,7 +29,8 @@ img { display: block; max-width: 100%; }
 .skip-link:focus { transform: translateY(0); }
 
 .announcement { min-height: 29px; display: flex; align-items: center; justify-content: center; gap: 11px; padding: 4px 14px; background: var(--olive-pale); color: var(--olive); font-size: 8px; letter-spacing: .16em; text-align: center; text-transform: uppercase; }
-.announcement-flower { color: var(--gold); font-size: 10px; }
+.announcement-flower { display: inline-flex; color: var(--gold); }
+.ornament-mark { width: 14px; height: 14px; flex: 0 0 auto; fill: currentColor; }
 .site-header { position: sticky; top: 0; z-index: 30; border-bottom: 1px solid rgba(74,42,32,.1); background: var(--cream); }
 .header-inner { position: relative; width: min(1440px, calc(100% - 72px)); height: 82px; display: flex; align-items: center; justify-content: center; margin-inline: auto; }
 .brand { position: absolute; left: 50%; top: 50%; width: 112px; display: block; transform: translate(-50%, -50%); }
@@ -70,14 +71,15 @@ img { display: block; max-width: 100%; }
 .collage-inset img { object-position: center 54%; }
 .collage-seal { position: absolute; z-index: 3; top: 13%; right: 10%; width: 104px; height: 104px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid rgba(114,115,86,.64); border-radius: 50%; background: var(--cream); color: var(--cocoa); font: italic 11px/1.15 var(--serif); text-align: center; transform: rotate(7deg); }
 .collage-seal b { margin: 2px 0; font: 500 17px/.9 var(--serif); }
-.collage-seal i { color: var(--gold); font-size: 11px; font-style: normal; }
+.collage-seal .seal-mark { width: 11px; height: 11px; color: var(--gold); }
 .collage-side-note { position: absolute; top: 45%; right: 1%; color: var(--olive); font-size: 7px; letter-spacing: .16em; text-transform: uppercase; writing-mode: vertical-rl; }
 .scroll-cue { position: absolute; bottom: 21px; left: 50%; display: flex; align-items: center; gap: 12px; color: #8a7567; font-size: 8px; letter-spacing: .14em; text-transform: uppercase; transform: translateX(-50%); }
 .scroll-cue span:last-child { color: var(--olive); font-size: 14px; }
 
 .intro-band { background: var(--blush); }
 .intro-inner { min-height: 205px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; justify-items: center; gap: 30px; padding-block: 40px; }
-.intro-emblem { width: 106px; display: flex; align-items: center; gap: 5px; color: var(--gold); font-size: 13px; }
+.intro-emblem { width: 106px; display: flex; align-items: center; gap: 5px; color: var(--gold); }
+.intro-emblem .ornament-mark { width: 13px; height: 13px; }
 .intro-emblem i { width: 42px; height: 1px; background: currentColor; }
 .intro-inner p { margin: 0; color: var(--cocoa); font: 400 clamp(32px, 4.1vw, 50px)/1.05 var(--serif); text-align: center; }
 .intro-inner p em { color: var(--olive); }
@@ -125,9 +127,9 @@ h2 { color: var(--cocoa); font: 400 clamp(52px, 6.8vw, 84px)/.85 var(--serif); l
 .story-frame { position: relative; z-index: 1; height: clamp(420px, 54vw, 620px); overflow: hidden; background: #e7d4c5; box-shadow: 0 18px 50px rgba(74,42,32,.12); }
 .story-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 50%; }
 .story-visual::before { position: absolute; inset: 17px 0 5px 18px; border: 1px solid rgba(114,115,86,.46); content: ""; }
-.story-doodle { position: absolute; z-index: 2; color: var(--gold); font-size: 26px; }
+.story-doodle { position: absolute; z-index: 2; color: var(--gold); width: 25px; height: 25px; }
 .story-doodle-one { top: 3%; right: 2px; }
-.story-doodle-two { bottom: 7px; left: 11%; font-size: 16px; }
+.story-doodle-two { bottom: 7px; left: 11%; width: 16px; height: 16px; }
 .story-caption { position: absolute; z-index: 2; right: 38px; bottom: 37px; margin: 0; color: var(--cream); font: italic 18px var(--serif); text-shadow: 0 1px 8px rgba(40,25,15,.6); }
 .story-copy { max-width: 500px; }
 .story-copy .eyebrow { justify-content: flex-start; }
@@ -145,7 +147,7 @@ h2 { color: var(--cocoa); font: 400 clamp(52px, 6.8vw, 84px)/.85 var(--serif); l
 .craft-index { align-self: start; padding-top: 5px; color: var(--gold); font-size: 8px; letter-spacing: .12em; }
 .craft-item h3 { margin: 0 0 6px; color: var(--cocoa); font: 500 29px/1 var(--serif); }
 .craft-item p { max-width: 390px; margin: 0; color: var(--cocoa-soft); font-size: 9px; line-height: 1.8; }
-.craft-icon { justify-self: end; color: var(--olive); font-size: 20px; transition: transform .35s ease; }
+.craft-icon { justify-self: end; width: 20px; height: 20px; color: var(--olive); transition: transform .35s ease; }
 .craft-item:hover .craft-icon { transform: rotate(45deg); }
 
 .contact { position: relative; overflow: hidden; background: var(--blush-soft); }
@@ -154,7 +156,7 @@ h2 { color: var(--cocoa); font: 400 clamp(52px, 6.8vw, 84px)/.85 var(--serif); l
 .contact h2 { position: relative; z-index: 1; margin: 23px 0 16px; color: var(--cocoa); font: 400 clamp(59px, 7.7vw, 94px)/.81 var(--serif); letter-spacing: -.04em; }
 .contact h2 em { color: var(--olive); }
 .contact-description { max-width: 380px; margin-bottom: 13px; color: var(--cocoa-soft); font-size: 11px; line-height: 1.9; }
-.contact-flower { position: absolute; top: 20px; right: 7%; color: rgba(182,130,94,.3); font-size: 32px; }
+.contact-flower { position: absolute; top: 20px; right: 7%; width: 32px; height: 32px; color: rgba(182,130,94,.48); }
 .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 11px 30px; margin-top: 25px; }
 .contact-links a { display: inline-flex; align-items: center; gap: 8px; color: var(--cocoa); font-size: 9px; }
 .contact-links a > span { color: var(--olive); font-size: 7px; letter-spacing: .14em; text-transform: uppercase; }
@@ -288,7 +290,7 @@ h2 { color: var(--cocoa); font: 400 clamp(52px, 6.8vw, 84px)/.85 var(--serif); l
   .contact h2 { margin-block: 19px 13px; font-size: clamp(58px, 14.8vw, 77px); }
   .contact-description { max-width: 310px; font-size: 10px; }
   .contact-links { flex-direction: column; gap: 11px; }
-  .contact-flower { top: 15px; right: 3%; font-size: 24px; }
+  .contact-flower { top: 15px; right: 3%; width: 24px; height: 24px; }
   .footer-top { display: grid; grid-template-columns: auto 1fr; gap: 13px 17px; padding-block: 25px; }
   .footer-brand { width: 69px; grid-row: span 2; }
   .footer-brand img { height: 65px; }
